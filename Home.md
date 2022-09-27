@@ -75,9 +75,11 @@ JDBC는 자바 개발자라면 꼭 알아두어야 하는 필수 기본 기술 �
 ### 커넥션 풀 이해
 
 ### DataSource 이해
+- 커넥션을 얻는 방법은 JDBC DriverManager를 직접 사용하거나, 커넥션 풀을 사용하는 등 다양한 방법이 존재한다.
 - 커넥션을 획득하는 다양한 방법
 ![image](https://user-images.githubusercontent.com/78452555/192221673-97414b79-737a-4552-a780-6ac67d359af8.png)
-
+- DataSource는 커넥션을 획득하는 방법을 추상화한 인터페이스이다.
+![image](https://user-images.githubusercontent.com/78452555/192573858-9ce6e309-1441-429e-8bcf-e8d4b5d1fc26.png)
 
 ### DataSource 예제1 - DriverManager
 
