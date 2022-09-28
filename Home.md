@@ -124,6 +124,11 @@ JDBC는 자바 개발자라면 꼭 알아두어야 하는 필수 기본 기술 �
 ### 트랜잭션 문제 해결 - 트랜잭션 AOP 이해
 
 ### 트랜잭션 문제 해결 - 트랜잭션 AOP 적용
+- Test 실패함. 이유는??
+  - 예외 발생 테스트에서 롤백이 되지 않았다.
+  - @Transactional을 사용하려면 Spring Application을 구동해야 한다. => @SpringBootTest를 사용하도록 수정한다.
+  - 현재 직접 만들어서 사용하고 있던 객체들을 Spring Bean을 통해 주입받는 형태가 되어야 한다. 
+    - Repository, Service 등 필요한 객체들을 @Bean으로 등록하고 @Test에서는 @Autowired로 Field Injection 하도록 수정한다. 
 
 ### 트랜잭션 문제 해결 - 트랜잭션 AOP 정리
 
